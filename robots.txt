@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miljenka-prompt.github.io/Human-as-Conductor/sitemap.xml
