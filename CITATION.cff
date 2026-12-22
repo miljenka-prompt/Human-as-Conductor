@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the relevant Zenodo publication when referencing this research."
+title: "Human-as-Conductor (HaC) research website"
+authors:
+  - family-names: "Ćurković"
+    given-names: "Miljenka"
+    orcid: "https://orcid.org/0009-0000-8662-0515"
+url: "https://miljenka-prompt.github.io/Human-as-Conductor/"
+repository-code: "https://github.com/miljenka-prompt/Human-as-Conductor"
+preferred-citation:
+  type: report
+  title: "Human-as-Conductor: A Practical AI Literacy Framework for Article 4 of the EU AI Act, with an Extension for Minors (v1.1)"
+  authors:
+    - family-names: "Ćurković"
+      given-names: "Miljenka"
+      orcid: "https://orcid.org/0009-0000-8662-0515"
+  year: 2026
+  doi: "10.5281/zenodo.21502677"
