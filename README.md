@@ -4,7 +4,7 @@
 
 [ORCID](https://orcid.org/0009-0000-8662-0515) · [Research website](https://miljenka-prompt.github.io/Human-as-Conductor/)
 
-Human-as-Conductor is a framework for AI literacy, accountable delegation and meaningful human control of AI systems, including agentic AI.
+Human-as-Conductor (HaC) is an original framework created by Miljenka Ćurković and first published on Zenodo in 2026. It covers AI literacy, accountable delegation and meaningful human control of AI systems, including agentic AI.
 
 ## Publications
 
