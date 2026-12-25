@@ -14,6 +14,12 @@ Human-as-Conductor (HaC) is an original framework created by Miljenka Ćurković
 4. **Addendum 02 — Legitimacy of Authority and Points of Refusal (v1.1)** — https://doi.org/10.5281/zenodo.25504322
 5. **Addendum 03 — Relational & Reciprocal Alignment** — https://doi.org/10.5281/zenodo.24648700
 
+## Operational Briefs
+
+- **HaC Operational Brief 01: Who Authorised You? Ten Rules for Overseeing AI Agents** — https://doi.org/10.5281/zenodo.25621699
+  - Published 25 December 2026. Ten practical rules for verifiable authority, bounded delegation, protected oversight, escalation and oversight-dependent scaling, with a five-question pre-launch check.
+  - Author: Miljenka Ćurković. AI collaborators: Claude Opus 5.6 and Opus 5.5 (Anthropic), and ChatGPT GPT-6.2 (OpenAI). Governance proposal; not empirically validated.
+
 ## Research methodology
 
 The framework is developed under human direction through iterative drafting, source checking, critical review and cross-review involving multiple AI models. The author retains final editorial responsibility. The framework is a research proposal, not a claim of completed empirical validation or regulatory endorsement.
